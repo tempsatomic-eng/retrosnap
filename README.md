@@ -17,6 +17,8 @@
 
 ## Установка
 
+Версия **1.0.1**.
+
 Последний подписанный APK: [GitHub Releases](https://github.com/tempsatomic-eng/retrosnap/releases/latest).
 
 Репозиторий: [tempsatomic-eng/retrosnap](https://github.com/tempsatomic-eng/retrosnap).

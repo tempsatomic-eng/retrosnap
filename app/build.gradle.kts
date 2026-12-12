@@ -22,10 +22,10 @@ android {
         targetSdk = 35
         versionCode = providers.gradleProperty("versionCode")
             .map(String::toInt)
-            .orElse(1)
+            .orElse(10001)
             .get()
         versionName = providers.gradleProperty("versionName")
-            .orElse("1.0.0")
+            .orElse("1.0.1")
             .get()
         vectorDrawables.useSupportLibrary = true
     }
