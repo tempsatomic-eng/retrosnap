@@ -15,6 +15,12 @@
 
 ---
 
+## Установка
+
+Последний подписанный APK: [GitHub Releases](https://github.com/tempsatomic-eng/retrosnap/releases/latest).
+
+Репозиторий: [tempsatomic-eng/retrosnap](https://github.com/tempsatomic-eng/retrosnap).
+
 ## 1. Что умеет приложение
 
 - **Прямой Camera2**: собственный `CameraDevice`, `CameraCaptureSession`,
